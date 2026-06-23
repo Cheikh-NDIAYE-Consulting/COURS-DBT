@@ -1,0 +1,72 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels Python
+.venv/
+venv/
+env/
+ENV/
+
+# Fichiers Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# =========================
+# Variables d'environnement / secrets
+# =========================
+.env
+.env.*
+*.env
+secrets.*
+credentials.*
+*.key
+*.pem
+
+# =========================
+# dbt
+# =========================
+target/
+dbt_packages/
+logs/
+
+# Ne pas versionner les profils de connexion locaux
+profiles.yml
+
+# Si tu utilises dbt Cloud localement
+.dbt/
+
+# =========================
+# DuckDB
+# =========================
+*.duckdb
+*.duckdb.wal
+*.db
+*.db.wal
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Système Windows / Mac
+# =========================
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# =========================
+# Fichiers temporaires
+# =========================
+*.tmp
+*.temp
+*.log
