@@ -11,6 +11,14 @@ venv/
 env/
 ENV/
 
+
+# Environnements virtuels Python dédié
+.my_dbt_env/
+my_dbt_env/
+my_dbt_env/
+MY_DBT_ENV/
+
+
 # Fichiers Python packaging
 build/
 dist/
@@ -26,6 +34,10 @@ dist/
 .env
 .env.*
 *.env
+
+.my_dbt_env
+.my_dbt_env.*
+*.my_dbt_env
 secrets.*
 credentials.*
 *.key
